@@ -1,0 +1,4 @@
+Welcome to the Project0 wiki!
+<source lang="C">
+int i = 0 ;
+</source>
