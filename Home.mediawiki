@@ -1,4 +1,11 @@
 Welcome to the Project0 wiki!
 <source lang="C">
 int i = 0 ;
+((post_to_task_hack_t *)(&p_msg->data[0]))->callback(p_msg);
+data_dispatcher_register_default(hci->event_dispatcher, btu_hci_msg_queue);
+
+fixed_queue_register_dequeue(btu_hci_msg_queue,
+    thread_get_reactor(bt_workqueue_thread),
+    btu_hci_msg_ready,
+    NULL);
 </source>
