@@ -9,3 +9,5 @@ fixed_queue_register_dequeue(btu_hci_msg_queue,
     btu_hci_msg_ready,
     NULL);
 </source>
+
+[[Link]]
